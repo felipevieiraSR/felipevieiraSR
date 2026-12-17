@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá, eu sou o Felipe Vieira 👋
 
-<!--
-**felipevieiraSR/felipevieiraSR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Licenciatura em Computação** no Instituto Federal de Brasília (**IFB**), com formação **Técnica Integrada em Eletromecânica** e **Inglês Avançado (C1)**. Atuo na construção de aplicações **Front-End**, **automações com APIs/webhooks** e soluções com **IA aplicada (RAG e LLMs)**, buscando oportunidades de **estágio** em Brasília-DF ou remoto.
 
-Here are some ideas to get you started:
+### Tecnologias principais
+- **Front-End:** React 18, JavaScript (ES6+), Vite, Ant Design, Recharts, Tailwind CSS, HTML5, CSS3
+- **Back-End, Automação & IA:** Python (AsyncIO), Node.js, APIs REST, Webhooks, n8n, OpenAI API, Supabase pgvector (RAG), Ollama, Docker
+- **Banco de Dados & Qualidade:** PostgreSQL, SQL, Git, GitHub, testes unitários e de integração, segurança defensiva (Anti-SSRF, DNS Pinning, ReDoS)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projetos em destaque
+- **[edubot-assistente-de-IA](https://github.com/felipevieiraSR/edubot-assistente-de-IA)** — Agente autônomo de suporte acadêmico com RAG (OpenAI Embeddings + Supabase pgvector HNSW), microsserviços via Webhooks no n8n e front-end em produção ([edubot-phi.vercel.app](https://edubot-phi.vercel.app)).
+- **[bottelegram](https://github.com/felipevieiraSR/bottelegram)** — Sistema assíncrono em Python (`AsyncIO` + Telethon MTProto) para monitoramento e triagem em tempo real com persistência atômica (`fsync`), segurança defensiva (Anti-SSRF, DNS Pinning, ReDoS) e testes unitários.
+- **[EA2-RAG-Webhooks](https://github.com/felipevieiraSR/EA2-RAG-Webhooks)** — Arquitetura de integração com RAG e Webhooks para orquestração de consultas automatizadas.
+
+### Contato
+- **LinkedIn:** [linkedin.com/in/felipe-vieira-1ab9b9413](https://www.linkedin.com/in/felipe-vieira-1ab9b9413/)
+- **Portfólio / EduBot:** [edubot-phi.vercel.app](https://edubot-phi.vercel.app)
+- **E-mail:** felipesaliba5@gmail.com
