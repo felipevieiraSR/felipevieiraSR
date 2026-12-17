@@ -1,4 +1,4 @@
-Sou o Felipe Vieira
+# Olá, eu sou o Felipe Vieira 👋
 
 Estudante de **Licenciatura em Computação** no Instituto Federal de Brasília (**IFB**), com formação **Técnica Integrada em Eletromecânica** e **Inglês Avançado (C1)**. Atuo na construção de aplicações **Front-End**, **automações com APIs/webhooks** e soluções com **IA aplicada (RAG e LLMs)**, buscando oportunidades de **estágio** em Brasília-DF ou remoto.
 
@@ -9,6 +9,7 @@ Estudante de **Licenciatura em Computação** no Instituto Federal de Brasília 
 
 ### Projetos em destaque
 - **[edubot-assistente-de-IA](https://github.com/felipevieiraSR/edubot-assistente-de-IA)** — Agente autônomo de suporte acadêmico com RAG (OpenAI Embeddings + Supabase pgvector HNSW), microsserviços via Webhooks no n8n e front-end em produção ([edubot-phi.vercel.app](https://edubot-phi.vercel.app)).
+- **[Desafio-Primora](https://github.com/felipevieiraSR/Desafio-Primora)** — Painel executivo multi-tenant em React 18, Vite, Ant Design e Recharts com motor modular de métricas financeiras/operacionais, acessibilidade WCAG e testes automatizados ([desafio-primora.vercel.app](https://desafio-primora.vercel.app)).
 - **[bottelegram](https://github.com/felipevieiraSR/bottelegram)** — Sistema assíncrono em Python (`AsyncIO` + Telethon MTProto) para monitoramento e triagem em tempo real com persistência atômica (`fsync`), segurança defensiva (Anti-SSRF, DNS Pinning, ReDoS) e testes unitários.
 - **[EA2-RAG-Webhooks](https://github.com/felipevieiraSR/EA2-RAG-Webhooks)** — Arquitetura de integração com RAG e Webhooks para orquestração de consultas automatizadas.
 
