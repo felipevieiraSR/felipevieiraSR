@@ -1,4 +1,4 @@
-# Olá, eu sou o Felipe Vieira 👋
+Sou o Felipe Vieira
 
 Estudante de **Licenciatura em Computação** no Instituto Federal de Brasília (**IFB**), com formação **Técnica Integrada em Eletromecânica** e **Inglês Avançado (C1)**. Atuo na construção de aplicações **Front-End**, **automações com APIs/webhooks** e soluções com **IA aplicada (RAG e LLMs)**, buscando oportunidades de **estágio** em Brasília-DF ou remoto.
 
